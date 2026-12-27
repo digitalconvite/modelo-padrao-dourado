@@ -63,7 +63,7 @@
       aspect-ratio:853/1844;
       overflow:hidden;
       isolation:isolate;
-      background-image:url("imagens/envelope-clean.png");
+      background-image:url("imagens/envelope.png");
       background-position:center;
       background-size:100% 100%;
       background-repeat:no-repeat;
@@ -92,20 +92,6 @@
       border-radius:4px;
     }
 
-    .initial{
-      font-family:"Alex Brush",cursive;
-      font-size:clamp(65px, 12.65cqw, 108px);
-      line-height:.78;
-      letter-spacing:-.04em;
-    }
-
-    .amp{
-      font-family:"Cormorant Garamond",serif;
-      font-size:clamp(26px, 5.28cqw, 45px);
-      line-height:1;
-      font-weight:500;
-    }
-
     .small-serif{
       font-family:"Cormorant Garamond",serif;
       font-size:clamp(14px, 2.70cqw, 23px);
@@ -113,20 +99,13 @@
       font-weight:500;
     }
 
-    .names{
-      font-family:"Alex Brush",cursive;
-      font-size:clamp(32px, 6.68cqw, 57px);
-      line-height:.95;
-    }
+   
 
     /* Coordinates are proportional to the original 853 × 1844 artwork. */
-    #initial-M{left:34.00%; top:22.00%; width:12.00%;} /* Diminuindo left vai p esquerda, diminuir top vai p cima  */
-    #initial-I{left:44.00%; top:30.00%; width:22.00%;} /* Diminuindo o left o I vai para esquerda  */
-    #amp{left:46.0%; top:26.99%; width:8.00%;} /* Diminuindo o top o & sobe  */
+   
     #title{left:31.5%; top:41.55%; width:37.0%;}
     #closing{left:38.5%; top:76.65%; width:24.0%;}
-    #names{left:25.5%; top:79.15%; width:49.0%;}
-
+  
     .seal-link{
       position:absolute;
       z-index:10;
@@ -252,15 +231,6 @@
 </head>
 <body>
   <main class="invitation" aria-label="Convite de casamento">
-    <div id="initial-M" class="editable initial" contenteditable="true" spellcheck="false" data-key="initialF">M</div>
-    <div id="amp" class="editable amp" contenteditable="true" spellcheck="false" data-key="amp">&amp;</div>
-    <div id="initial-I" class="editable initial" contenteditable="true" spellcheck="false" data-key="initialM">I</div>
-
-    <div id="title" class="editable small-serif" contenteditable="true" spellcheck="false" data-key="title">NOSSO CASAMENTO</div>
-
-    <div id="closing" class="editable small-serif" contenteditable="true" spellcheck="false" data-key="closing">COM AMOR,</div>
-    <div id="names" class="editable names" contenteditable="true" spellcheck="false" data-key="names">Murilo &amp; Isabela</div>
-
     <a class="seal-link"
    id="sealLink"
    href="https://digitalconvite.github.io/modelo-padrao-dourado/convite"
